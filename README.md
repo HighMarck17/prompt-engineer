@@ -6,7 +6,7 @@ You describe the task in your own words, even in one line. Claude asks a few sho
 
 It does not stop at a well-written draft: it attacks it. It reads the draft the way the model, a careless user and someone trying to misuse it would, looks for where it fails, and fixes what it finds.
 
-You get the prompt, ready to copy, and a short answer: does it do the job, what the attack found, and what the prompt cannot handle on its own, such as a permission, a check in your code or a model setting.
+You get the prompt, ready to copy, and a short answer: does it do the job, what the attack found, and what the prompt cannot handle on its own, such as a permission, a check in your code or a model parameter.
 
 It works in Claude Code, claude.ai and the Claude API. It writes prompts for Claude and other models: system prompts, agents, Claude Projects, Custom GPTs, Gemini Gems, CLAUDE.md files and skills.
 
@@ -67,7 +67,9 @@ In the tests, this prompt handled every transcript: relative dates, ideas nobody
 
 ## Install
 
-Claude Code:
+Claude Code, Cowork and the Claude apps: add it from its page in [Anthropic's plugin directory](https://claude.ai/customize/plugins/id/b4be8c1a-c727-4a48-88f9-7888ad4e1e61%40anthropic-plugin-directory).
+
+Claude Code, from this repository:
 
 ```text
 /plugin marketplace add HighMarck17/prompt-engineer
