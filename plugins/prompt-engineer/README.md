@@ -6,9 +6,9 @@ You describe the task in your own words, even in one line. Claude asks a few sho
 
 It does not stop at a well-written draft: it attacks it. It reads the draft the way the model, a careless user and someone trying to misuse it would, looks for where it fails, and fixes what it finds.
 
-You get the prompt, ready to copy, and a short answer: does it do the job, what the attack found, and what the prompt cannot handle on its own, such as a permission, a check in your code or a model setting.
+You get the prompt, ready to copy, and a short answer: does it do the job, what the attack found, and what the prompt cannot handle on its own, such as a permission, a check in your code or a model parameter.
 
-It writes prompts for Claude and other models: system prompts, agents, Claude Projects, Custom GPTs, Gemini Gems, CLAUDE.md files and skills.
+It writes prompts for Claude and other models: system prompts, agents, Claude Projects, Custom GPTs, Gemini Gems, project instructions files for coding agents, and skills.
 
 ## Use
 
@@ -19,14 +19,14 @@ I need a system prompt for a support bot that can look up orders.
 Make this prompt shorter and safer: <paste the prompt, or attach the file>
 ```
 
-Claude starts the skill on its own when you ask for a prompt. In Claude Code you can also call it with `/prompt-engineer:refine-prompt <request>`. Answer the questions, say "ok" to take the defaults it proposes, or say "proceed" to skip them.
+Claude starts the skill on its own when you ask for a prompt. Answer the questions, say "ok" to take the defaults it proposes, or say "proceed" to skip them.
 
 ## What it runs
 
-The plugin is one skill: a single file of instructions for Claude. It has no scripts, hooks, connectors or subagents, so it sends no data anywhere beyond your conversation with Claude. Claude reads a file only when you give it one, and writes no file unless you ask for one.
+The plugin is one skill: a single file of instructions for Claude. It runs no code and connects to no service, so it sends no data anywhere beyond your conversation with Claude. Claude reads a file only when you give it one, and writes no file unless you ask for one.
 
 ## More
 
-The [repository](https://github.com/HighMarck17/prompt-engineer) has the full README, with a real example from the request to the finished prompt.
+The repository linked from this listing has the full README, with a real example from the request to the finished prompt.
 
 License: MIT.
