@@ -1,12 +1,12 @@
 # prompt-engineer
 
-A simple skill that takes care of your prompts. It writes a new one or improves yours, then tries to break it and fixes the weak spots before you use it.
+Claude guesses the rules you left out. This skill asks you for them.
 
-You describe the task in your own words, even in one line. Claude asks a few short questions about the rules it cannot guess, then writes the prompt to the current prompting guidance for the model that will run it.
+You have a rough idea for a prompt and say it in one line, maybe by voice. The skill asks up to five questions about what you didn't say, each with an answer ready. You correct what's wrong and get a structured prompt you can copy and use every day.
 
-It does not stop at a well-written draft: it attacks it. It reads the draft the way the model, a careless user and someone trying to misuse it would, looks for where it fails, and fixes what it finds.
+Before it hands the prompt over, it attacks its own draft: it reads it the way the model, a careless user and someone trying to misuse it would, and fixes the weak spots. With the prompt comes a short note: what it found, and what to handle outside the prompt, such as a permission or a check in your code.
 
-You get the prompt, ready to copy, and a short answer: does it do the job, what the attack found, and what the prompt cannot handle on its own, such as a permission, a check in your code or a model parameter.
+It fits agents and jobs that repeat and follow your own rules: mailbox checks, news briefs, PC cleanup, customer support, product copy, meeting notes, data extraction. If you have already written every rule, you don't need it.
 
 It writes prompts for Claude and other models: system prompts, agents, Claude Projects, Custom GPTs, Gemini Gems, project instructions files for coding agents, and skills.
 
@@ -19,7 +19,7 @@ I need a system prompt for a support bot that can look up orders.
 Make this prompt shorter and safer: <paste the prompt, or attach the file>
 ```
 
-Claude starts the skill on its own when you ask for a prompt. Answer the questions, say "ok" to take the defaults it proposes, or say "proceed" to skip them.
+Claude starts the skill on its own when you ask for a prompt. Answer the questions, correct only the defaults that are wrong, or say "ok to the defaults". Say "proceed" to skip the questions.
 
 ## What it runs
 

@@ -1,7 +1,7 @@
 {
   "name": "prompt-engineer",
-  "version": "1.0.1",
-  "description": "Write or optimize a prompt for a target model: it asks for the rules it cannot infer, attacks the draft against the spec, and returns the fixed prompt with a short answer on whether it is effective and optimized.",
+  "version": "1.1.0",
+  "description": "Say what you need in one line: it asks for the rules you left out, each with an answer ready, writes a structured prompt you can reuse, attacks its own draft and fixes the weak spots before you use it.",
   "author": {
     "name": "HighMarck (M.S.)",
     "url": "https://github.com/HighMarck17"
