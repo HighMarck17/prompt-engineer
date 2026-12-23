@@ -162,9 +162,10 @@ Claude can start the skill on its own when you ask for a prompt. In Claude Code 
 
 It writes prompts for Claude, on which it was tested, and for other models: system prompts, agents, Claude Projects, Custom GPTs, Gemini Gems, CLAUDE.md files and skills.
 
-## Article
+## Articles
 
-[I tested my prompt-writing skill against plain Claude. Here's when it helps](https://dev.to/highmarck/i-tested-my-prompt-writing-skill-against-plain-claude-heres-when-it-helps-2ghg)
+- [Your AI is guessing what you want. Mine asks first, and the new version is a big step up](https://dev.to/highmarck/your-ai-is-guessing-what-you-want-mine-asks-first-and-the-new-version-is-a-big-step-up-41me), on version 1.1
+- [I tested my prompt-writing skill against plain Claude. Here's when it helps](https://dev.to/highmarck/i-tested-my-prompt-writing-skill-against-plain-claude-heres-when-it-helps-2ghg), on version 1.0
 
 ## License
 
