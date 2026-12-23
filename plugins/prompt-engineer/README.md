@@ -14,10 +14,8 @@ It writes prompts for Claude and other models: system prompts, agents, Claude Pr
 
 Ask for a prompt the way you would ask a colleague:
 
-```text
-I need a system prompt for a support bot that can look up orders.
-Make this prompt shorter and safer: <paste the prompt, or attach the file>
-```
+- "I need a system prompt for a support bot that can look up orders."
+- "Make this prompt shorter and safer", with the prompt pasted below or the file attached.
 
 Claude starts the skill on its own when you ask for a prompt. Answer the questions, correct only the defaults that are wrong, or say "ok to the defaults". Say "proceed" to skip the questions.
 
